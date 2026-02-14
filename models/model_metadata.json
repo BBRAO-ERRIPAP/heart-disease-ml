@@ -1,0 +1,21 @@
+{
+    "model_name": "Logistic Regression",
+    "features": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal"
+    ],
+    "training_date": "2026-02-13 22:01:29",
+    "test_size": 61,
+    "train_size": 242
+}
