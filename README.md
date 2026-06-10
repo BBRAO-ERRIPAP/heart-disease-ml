@@ -343,9 +343,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📧 Contact
 
 For questions or support, please contact:
-- Email: your.email@example.com
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your Name](https://linkedin.com/in/yourprofile)
+- Email: jujjuvarapunikhila236@example.com
+- GitHub: [@Jujjuvarapu-Nikhila](https://github.com/Jujjuvarapu-Nikhila)
+- LinkedIn: [Jujjuvarapu Nikhila](https://www.linkedin.com/in/jujjuvarapu-nikhila-251343369?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
 ## ⚠️ Disclaimer
 
